@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Fountain (lot 16; the unbuilt stage uses empty_land): a stone basin with water arcing from a central jet. -->
+  <path d="M50,60 L50,14" stroke="#4AA8E8" stroke-width="7" stroke-linecap="round"/>
+  <path d="M50,18 C34,18 24,34 22,60 M50,18 C66,18 76,34 78,60" fill="none" stroke="#4AA8E8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M8,64 L92,64 L84,90 L16,90 Z" fill="#B8B8C8" stroke="#6A6A80" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M14,64 L86,64 L84,72 L16,72 Z" fill="#6AC0F0"/>
+</svg>

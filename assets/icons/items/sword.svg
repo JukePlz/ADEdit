@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Sword (category 15): simplified from the game's sword art. A thick box-shaped silver blade pointing to the top
+       left, its square end cap facing the viewer, a light right face and a darker lower face, tapering toward the hilt.
+       The hilt is symmetric about the blade axis y = x - 3: a gold crossguard whose ends turn up (right) and left (left)
+       with slightly rounded bends, a gold grip and a round, disc-shaped pommel. -->
+  <defs>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E2E0EA"/></linearGradient>
+    <linearGradient id="lit" gradientUnits="userSpaceOnUse" x1="28" y1="10" x2="72" y2="58"><stop offset="0" stop-color="#D2D0DC"/><stop offset="1" stop-color="#EEEEF4"/></linearGradient>
+    <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="16" y1="28" x2="64" y2="66"><stop offset="0" stop-color="#5A5866"/><stop offset="1" stop-color="#9C9AA8"/></linearGradient>
+    <radialGradient id="gold" gradientUnits="userSpaceOnUse" cx="72" cy="66" r="30"><stop offset="0" stop-color="#F6F2BC"/><stop offset="0.5" stop-color="#D8CC66"/><stop offset="1" stop-color="#A49440"/></radialGradient>
+    <linearGradient id="grip" gradientUnits="userSpaceOnUse" x1="82.5" y1="84.5" x2="87.5" y2="79.5"><stop offset="0" stop-color="#7A6C20"/><stop offset="0.55" stop-color="#E2D67C"/><stop offset="1" stop-color="#9A8A34"/></linearGradient>
+    <radialGradient id="pommel" cx="0.38" cy="0.35" r="0.7"><stop offset="0" stop-color="#E6DA80"/><stop offset="0.6" stop-color="#A8963C"/><stop offset="1" stop-color="#5E5212"/></radialGradient>
+  </defs>
+  <!-- grip and pommel, on the axis -->
+  <path d="M80.5,72.5 L94.5,86.5 L89.5,91.5 L75.5,77.5 Z" fill="url(#grip)"/>
+  <ellipse cx="0" cy="0" rx="6.5" ry="4.5" transform="translate(92.5,89.5) rotate(-45)" fill="url(#pommel)"/>
+  <!-- crossguard (the left half is the mirror image of the right half) -->
+  <path d="M83,40 L96,40 L96,59 C96,63 91,64 87,68 Q76,72 71,84 C67,88 66,93 62,93 L43,93 L43,80 L57,80 Q60,80 60.5,77 L62,71 L74,59 L80,57.5 Q83,57 83,54 Z" fill="url(#gold)"/>
+  <path d="M83,54 L83,40 L96,40 M43,93 L43,80 L57,80" fill="none" stroke="#FAF6C8" stroke-width="1.2" opacity="0.8"/>
+  <!-- blade: lower face, right face, end cap -->
+  <path d="M6,28 L30,26 L70.5,63.5 L62.5,71.5 Z" fill="url(#shade)"/>
+  <path d="M27,4 L75.5,57.5 L70.5,63.5 L30,26 Z" fill="url(#lit)"/>
+  <path d="M4,4 L27,4 L30,26 L6,28 Z" fill="url(#cap)"/>
+</svg>

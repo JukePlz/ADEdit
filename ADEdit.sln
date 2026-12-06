@@ -1,0 +1,41 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{DC31C88F-739F-444E-8508-F087BBA9C159}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ADEdit.Core", "src\ADEdit.Core\ADEdit.Core.csproj", "{7F59335F-E65A-4AE9-A2C4-D238740562A7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ADEdit.Plugin.Gtk", "src\ADEdit.Plugin.Gtk\ADEdit.Plugin.Gtk.csproj", "{D80FD6CB-7148-45FB-A62E-DE30EA76A5DB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ADEdit.Plugin.Windows", "src\ADEdit.Plugin.Windows\ADEdit.Plugin.Windows.csproj", "{29900485-36BE-4DC3-8650-FF030C53CDE1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7F59335F-E65A-4AE9-A2C4-D238740562A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F59335F-E65A-4AE9-A2C4-D238740562A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F59335F-E65A-4AE9-A2C4-D238740562A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F59335F-E65A-4AE9-A2C4-D238740562A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D80FD6CB-7148-45FB-A62E-DE30EA76A5DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D80FD6CB-7148-45FB-A62E-DE30EA76A5DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D80FD6CB-7148-45FB-A62E-DE30EA76A5DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D80FD6CB-7148-45FB-A62E-DE30EA76A5DB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29900485-36BE-4DC3-8650-FF030C53CDE1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29900485-36BE-4DC3-8650-FF030C53CDE1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29900485-36BE-4DC3-8650-FF030C53CDE1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29900485-36BE-4DC3-8650-FF030C53CDE1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7F59335F-E65A-4AE9-A2C4-D238740562A7} = {DC31C88F-739F-444E-8508-F087BBA9C159}
+		{D80FD6CB-7148-45FB-A62E-DE30EA76A5DB} = {DC31C88F-739F-444E-8508-F087BBA9C159}
+		{29900485-36BE-4DC3-8650-FF030C53CDE1} = {DC31C88F-739F-444E-8508-F087BBA9C159}
+	EndGlobalSection
+EndGlobal

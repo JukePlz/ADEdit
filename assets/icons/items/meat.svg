@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Meat (Special 6): simplified from the game's sprite: a two-lobed orange-brown roast with a white bone sticking out
+       at the top right. -->
+  <defs>
+    <radialGradient id="roast" cx="0.4" cy="0.35" r="0.75"><stop offset="0" stop-color="#F6B07A"/><stop offset="0.55" stop-color="#D2763A"/><stop offset="1" stop-color="#7A3A14"/></radialGradient>
+  </defs>
+  <!-- bone -->
+  <path d="M62,40 L80,14" stroke="#6E6458" stroke-width="10" stroke-linecap="round"/>
+  <path d="M62,40 L80,14" stroke="#F2EEE6" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="78" cy="11" r="5" fill="#F2EEE6" stroke="#6E6458" stroke-width="2"/>
+  <circle cx="85" cy="16" r="5" fill="#F2EEE6" stroke="#6E6458" stroke-width="2"/>
+  <!-- two lobes -->
+  <path d="M10,62 C10,44 24,36 40,40 C46,32 62,32 72,40 C88,46 92,64 82,78 C72,92 46,94 30,88 C16,84 10,74 10,62 Z" fill="url(#roast)" stroke="#5A2A0C" stroke-width="2.5"/>
+  <path d="M44,44 C50,56 50,72 44,86" fill="none" stroke="#8A4418" stroke-width="2.5"/>
+  <path d="M22,52 C26,46 32,44 38,46" fill="none" stroke="#FFD2A8" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <path d="M56,46 C62,42 70,42 76,48" fill="none" stroke="#FFD2A8" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+</svg>

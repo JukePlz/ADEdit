@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Fruit (category 2): simplified from the game's apple-like fruit art. Tinted variants override the body colours. -->
+  <defs>
+    <radialGradient id="body" cx="42%" cy="48%" r="62%">
+      <stop offset="0" stop-color="#E5463A"/>
+      <stop offset="0.55" stop-color="#CC2F27"/>
+      <stop offset="1" stop-color="#8A1B16"/>
+    </radialGradient>
+    <radialGradient id="shine" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#F59A9A" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#F59A9A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stem" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7A4A22"/>
+      <stop offset="0.5" stop-color="#B07A3C"/>
+      <stop offset="1" stop-color="#6A3E1C"/>
+    </linearGradient>
+  </defs>
+  <!-- body: wide, rounded-box apple with a dip at the stem -->
+  <path d="M50,34 C37,27 16,28 12,46 C8,64 16,85 34,90 C44,93 56,93 66,90 C84,85 92,64 88,46 C84,28 63,27 50,34 Z"
+        fill="url(#body)"/>
+  <ellipse cx="46" cy="53" rx="15" ry="8" fill="url(#shine)"/>
+  <!-- stem -->
+  <path d="M39,19 C43,16 48,15 51,16 C52,23 53,30 53,36 C50,38 46,38 44,37 C43,30 41,24 39,19 Z" fill="url(#stem)"/>
+  <ellipse cx="45" cy="17.5" rx="6" ry="2.2" fill="#5E3618" transform="rotate(-12 45 17.5)"/>
+  <!-- leaves: two angular facets each, like the game's low-poly leaves -->
+  <path d="M50,26 L60,12 L79,8 L80,22 L60,33 Z" fill="#3FAE2E"/>
+  <path d="M50,26 L60,12 L79,8 L60,33 Z" fill="#6CD24A"/>
+  <path d="M56,33 L73,27 L84,28 L79,33 L58,36 Z" fill="#2F8F22"/>
+  <path d="M56,33 L73,27 L84,28 L58,36 Z" fill="#58C03C"/>
+</svg>

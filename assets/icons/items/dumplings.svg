@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Dumplings (Quest 3): simplified from the game's sprite: a rectangular white tray tilted diagonally, holding four
+       round tan dumplings with green garnish. -->
+  <defs>
+    <radialGradient id="dumpling" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#E8D49A"/><stop offset="0.6" stop-color="#A88C54"/><stop offset="1" stop-color="#4E3A18"/></radialGradient>
+  </defs>
+  <g transform="translate(50,50) rotate(54)">
+    <rect x="-44" y="-26" width="88" height="52" rx="4" fill="#F2F2F2" stroke="#5E5E64" stroke-width="3"/>
+    <rect x="-36" y="-18" width="72" height="36" rx="3" fill="#B8B4A8"/>
+    <circle cx="-18" cy="-8" r="11" fill="url(#dumpling)"/>
+    <circle cx="6" cy="-8" r="11" fill="url(#dumpling)"/>
+    <circle cx="-6" cy="9" r="11" fill="url(#dumpling)"/>
+    <circle cx="18" cy="9" r="11" fill="url(#dumpling)"/>
+    <circle cx="-16" cy="-10" r="3" fill="#3CB040"/>
+    <circle cx="8" cy="-10" r="3" fill="#3CB040"/>
+    <circle cx="-4" cy="7" r="3" fill="#3CB040"/>
+    <circle cx="20" cy="7" r="3" fill="#3CB040"/>
+  </g>
+</svg>

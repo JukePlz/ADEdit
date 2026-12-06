@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Library (lot 18): three books on a shelf, the last one leaning. -->
+  <rect x="10" y="22" width="20" height="66" fill="#C83A3A" stroke="#6A1A1A" stroke-width="4"/>
+  <rect x="32" y="12" width="22" height="76" fill="#3A6AC8" stroke="#1A306A" stroke-width="4"/>
+  <path d="M10,34 L30,34 M10,74 L30,74 M32,26 L54,26 M32,74 L54,74" stroke="#F0D060" stroke-width="4"/>
+  <path d="M58,86 L74,22 L92,27 L76,90 Z" fill="#3A9A4A" stroke="#1A4A20" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="4" y="88" width="92" height="8" fill="#8A5A30"/>
+</svg>

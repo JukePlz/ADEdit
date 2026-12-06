@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Unidentified item flag (0x80): a square cardboard box seen slightly from above and the right, a question mark on
+       its front side. -->
+  <!-- top and right faces -->
+  <path d="M10,28 L28,12 L92,12 L74,28 Z" fill="#E8C68A" stroke="#6E4A1C" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M74,28 L92,12 L92,74 L74,90 Z" fill="#A8743A" stroke="#6E4A1C" stroke-width="3" stroke-linejoin="round"/>
+  <!-- front face -->
+  <path d="M10,28 L74,28 L74,90 L10,90 Z" fill="#D2A060" stroke="#6E4A1C" stroke-width="3" stroke-linejoin="round"/>
+  <!-- question mark -->
+  <path d="M30,47 C30,38 36,34 42,34 C49,34 54,38 54,45 C54,51 50,53 46,56 C43,58 42,60 42,65" fill="none" stroke="#3E2408" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="42" cy="78" r="4.5" fill="#3E2408"/>
+</svg>

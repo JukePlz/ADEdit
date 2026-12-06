@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Windows build (WinForms, .NET 8). Core sources are compiled in so the plugin is a single DLL.
+       WinForms is pulled in with a FrameworkReference instead of UseWindowsForms so the plugin can also be
+       compiled on Linux/macOS SDKs (EnableWindowsTargeting) that don't ship the WindowsDesktop SDK targets. -->
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <AssemblyName>ADEdit</AssemblyName>
+    <RootNamespace>ADEdit.Plugin</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App.WindowsForms" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\ADEdit.Core\*.cs" LinkBase="Core" />
+    <Compile Include="..\Shared\*.cs" LinkBase="Shared" />
+    <!-- Item icons (64 x 64 PNGs rendered from assets/icons/items/*.svg by tools/render-icons.sh). -->
+    <EmbeddedResource Include="..\..\assets\icons\png\*.png" LogicalName="ADEdit.Icons.%(Filename).png" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Herb (category 1): simplified from the game's herb art: three broad green leaves rising from a brown clump of
+       earth. -->
+  <defs>
+    <linearGradient id="leafL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1F7A1C"/>
+      <stop offset="0.5" stop-color="#5CC444"/>
+      <stop offset="1" stop-color="#2C8E26"/>
+    </linearGradient>
+    <linearGradient id="leafC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2A8A26"/>
+      <stop offset="0.45" stop-color="#1C6A1C"/>
+      <stop offset="1" stop-color="#145414"/>
+    </linearGradient>
+    <linearGradient id="earth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B08848"/>
+      <stop offset="1" stop-color="#6E4A22"/>
+    </linearGradient>
+  </defs>
+  <!-- right leaf (behind) -->
+  <path d="M63,66 C67,48 73,32 83,26 C88,26 87,34 83,42 C77,53 71,62 67,70 Z" fill="url(#leafL)"/>
+  <!-- left leaf -->
+  <path d="M42,72 C36,52 24,32 13,19 C18,13 27,16 34,26 C43,40 48,56 50,70 Z" fill="url(#leafL)"/>
+  <!-- centre leaf -->
+  <path d="M46,73 C45,52 47,28 57,13 C63,11 69,15 72,23 C72,44 69,62 66,73 Z" fill="url(#leafC)"/>
+  <path d="M57,13 C60,12 63,13 64,16 C61,17 58,16 57,13 Z" fill="#7AD85A"/>
+  <path d="M60,20 C58,38 57,56 57,72" fill="none" stroke="#3FA034" stroke-width="1.4" opacity="0.8"/>
+  <!-- clump of earth -->
+  <path d="M32,74 L50,69 L73,68 L75,81 L64,88 L44,87 L35,84 Z" fill="url(#earth)"/>
+  <path d="M35,78 L50,74 L66,80 L55,84 Z" fill="#5A3A18" opacity="0.5"/>
+</svg>

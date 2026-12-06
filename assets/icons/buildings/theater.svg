@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Theater: a stage framed by red curtains under a gold valance. -->
+  <rect x="6" y="10" width="88" height="82" fill="#3A2A40"/>
+  <path d="M6,18 L40,18 C36,46 30,72 22,92 L6,92 Z" fill="#C82A3A" stroke="#6A1020" stroke-width="3"/>
+  <path d="M94,18 L60,18 C64,46 70,72 78,92 L94,92 Z" fill="#C82A3A" stroke="#6A1020" stroke-width="3"/>
+  <path d="M16,26 C20,52 18,72 14,90 M84,26 C80,52 82,72 86,90" fill="none" stroke="#8A1828" stroke-width="3"/>
+  <path d="M4,6 L96,6 L96,20 C80,28 66,20 50,28 C34,20 20,28 4,20 Z" fill="#E0B040" stroke="#8A6A18" stroke-width="3"/>
+  <rect x="6" y="86" width="88" height="8" fill="#8A5A30"/>
+</svg>

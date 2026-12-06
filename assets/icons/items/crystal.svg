@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Crystal (category 6): simplified from the game's crystal art: a dark blue hexagonal prism with pointed ends,
+       a lighter front face and a highlight at its top right. -->
+  <defs>
+    <linearGradient id="front" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#6268BE"/>
+      <stop offset="1" stop-color="#3C4196"/>
+    </linearGradient>
+    <radialGradient id="spark" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <polygon points="50,7 34,28 17,28" fill="#26285E"/>
+  <polygon points="50,7 68,28 34,28" fill="#3C3F8C"/>
+  <polygon points="50,7 83,28 68,28" fill="#30327A"/>
+  <polygon points="17,28 34,28 34,72 17,73" fill="#2A2C68"/>
+  <polygon points="34,28 68,28 68,72 34,72" fill="url(#front)"/>
+  <polygon points="68,28 83,28 83,73 68,72" fill="#23255C"/>
+  <polygon points="17,73 34,72 50,94" fill="#1E2050"/>
+  <polygon points="34,72 68,72 50,94" fill="#2E3172"/>
+  <polygon points="68,72 83,73 50,94" fill="#191B46"/>
+  <ellipse cx="60" cy="32" rx="9" ry="5" fill="url(#spark)"/>
+</svg>

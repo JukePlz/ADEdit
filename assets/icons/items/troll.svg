@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Troll (Sword 13, a troll weapon with its own sprite): simplified from the game's art. A sickle: a thick silver
+       blade curling from the shaft over the top to a point at the right, its dark inner edge facing down, an olive
+       binding where it meets the shaft, a short silver spur below the binding and a gold-wrapped grip. -->
+  <defs>
+    <linearGradient id="blade" gradientUnits="userSpaceOnUse" x1="40" y1="4" x2="46" y2="30"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.45" stop-color="#DCDCD0"/><stop offset="1" stop-color="#8E8E96"/></linearGradient>
+    <linearGradient id="spur" gradientUnits="userSpaceOnUse" x1="24" y1="56" x2="40" y2="72"><stop offset="0" stop-color="#E6E6DC"/><stop offset="1" stop-color="#9A9AA2"/></linearGradient>
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="10" y1="78" x2="22" y2="90"><stop offset="0" stop-color="#E8D48C"/><stop offset="0.55" stop-color="#B49650"/><stop offset="1" stop-color="#6E5A24"/></linearGradient>
+  </defs>
+  <!-- shaft and grip -->
+  <path d="M17,50 L27,50 L28,72 L18,72 Z" fill="#3A342C"/>
+  <path d="M16,70 L30,70 L30,94 L16,94 Z" fill="url(#gold)"/>
+  <path d="M16,76 L30,72 M16,83 L30,79 M16,90 L30,86" stroke="#4E3E14" stroke-width="2"/>
+  <ellipse cx="23" cy="94" rx="8" ry="3.5" fill="#8C7434"/>
+  <!-- spur below the binding -->
+  <path d="M27,55 L42,70 L37,74 L27,64 Z" fill="url(#spur)"/>
+  <path d="M27,64 L37,74 L42,70" fill="none" stroke="#3A3830" stroke-width="2"/>
+  <!-- blade: outer edge from the shaft over the top to the tip, inner edge back -->
+  <path d="M16,50 C8,34 14,10 42,6 C62,3 84,12 95,40 L86,37 C78,24 64,18 48,19 C30,21 24,34 28,50 Z" fill="url(#blade)"/>
+  <path d="M95,40 L86,37 C78,24 64,18 48,19 C30,21 24,34 28,50 L24,50 C20,32 28,14 48,14 C66,14 80,22 95,40 Z" fill="#4A4840" opacity="0.85"/>
+  <path d="M38,10 C46,7 54,7 60,8" stroke="#FFFFE8" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- binding -->
+  <path d="M14,48 L30,48 L30,56 L14,56 Z" fill="#6A6030"/>
+  <path d="M14,48 L30,48" stroke="#9A8C4A" stroke-width="1.5"/>
+</svg>

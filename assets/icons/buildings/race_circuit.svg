@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Race circuit (lot 1, both stages): a chequered flag on a pole. -->
+  <rect x="12" y="8" width="7" height="88" rx="3" fill="#6A6A80"/>
+  <defs><pattern id="chk" width="16" height="16" patternUnits="userSpaceOnUse" x="19" y="12">
+    <rect width="16" height="16" fill="#FFFFFF"/><rect width="8" height="8" fill="#1A1A24"/><rect x="8" y="8" width="8" height="8" fill="#1A1A24"/>
+  </pattern></defs>
+  <path d="M19,12 C40,4 58,20 92,10 L92,58 C58,68 40,52 19,60 Z" fill="url(#chk)" stroke="#1A1A24" stroke-width="4" stroke-linejoin="round"/>
+</svg>

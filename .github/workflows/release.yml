@@ -1,0 +1,57 @@
+# Makes a draft GitHub Release from the chosen branch (Actions → Release → Run workflow). Started by hand only.
+# The version comes from src/Shared/PluginInfo.cs (Version); the release and its tag are named v<Version>. The run
+# builds both plugins on Linux (the Windows project uses EnableWindowsTargeting) and attaches one zip per
+# platform. The release is a draft: check it and publish it from the Releases page; the tag is created on publish.
+name: Release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Read the version
+        run: |
+          version=$(sed -n 's/.*const string Version = "\(.*\)";.*/\1/p' src/Shared/PluginInfo.cs)
+          test -n "$version"
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+          echo "Version $version"
+
+      - name: Stop if the release already exists
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "v$VERSION" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            echo "::error::Release v$VERSION already exists (published or draft). Bump PluginInfo.Version or delete it."
+            exit 1
+          fi
+
+
+      - name: Build Linux plugin (GTK)
+        run: dotnet build src/ADEdit.Plugin.Gtk -c Release
+
+      - name: Build Windows plugin (WinForms)
+        run: dotnet build src/ADEdit.Plugin.Windows -c Release
+
+      - name: Package
+        run: |
+          mkdir -p out
+          zip -j "out/ADEdit-$VERSION-windows.zip" src/ADEdit.Plugin.Windows/bin/Release/net8.0-windows/ADEdit.dll
+          zip -j "out/ADEdit-$VERSION-linux.zip" src/ADEdit.Plugin.Gtk/bin/Release/net8.0/ADEdit.dll
+
+      - name: Create the draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v$VERSION" out/*.zip --repo "$GITHUB_REPOSITORY" --draft \
+            --target "$GITHUB_SHA" --title "ADEdit $VERSION" --generate-notes

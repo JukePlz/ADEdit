@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Gym: a dumbbell. -->
+  <rect x="26" y="44" width="48" height="12" fill="#A0A0B0" stroke="#4A4A5A" stroke-width="3"/>
+  <g fill="#3A3A4A" stroke="#1A1A24" stroke-width="3">
+    <rect x="8" y="26" width="12" height="48" rx="3"/><rect x="18" y="20" width="10" height="60" rx="3"/>
+    <rect x="80" y="26" width="12" height="48" rx="3"/><rect x="72" y="20" width="10" height="60" rx="3"/>
+  </g>
+</svg>

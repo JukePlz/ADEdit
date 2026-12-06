@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Koh's Head (Special 8; the game shows "?" as its name): simplified from the game's sprite: Koh's head in three-
+       quarter view, a mass of spiky red hair with an ahoge sticking up at the top, a ponytail at the back (bottom right)
+       and one visible eye; his fringe hides the other. -->
+  <defs>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6A58"/><stop offset="0.6" stop-color="#D42222"/><stop offset="1" stop-color="#8A1010"/></linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD8B4"/><stop offset="1" stop-color="#E8A47A"/></linearGradient>
+  </defs>
+  <!-- ponytail -->
+  <path d="M66,62 C78,64 86,74 92,92 C84,88 78,86 70,88 C74,80 70,72 62,70 Z" fill="url(#hair)" stroke="#5E0808" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- face -->
+  <path d="M28,64 C28,52 40,46 54,48 C68,50 74,60 72,72 C70,84 60,92 48,92 C36,92 28,80 28,64 Z" fill="url(#skin)" stroke="#7A4A2A" stroke-width="2.5"/>
+  <!-- hair: crown with an ahoge, fringe over the top and right of the face -->
+  <path d="M14,66 C8,48 14,30 30,22 C34,14 40,8 44,2 C46,10 46,16 44,20 C56,16 70,20 78,32 C86,44 84,58 76,66 C74,58 70,54 64,56 C66,64 70,72 72,80 C64,76 60,66 58,58 C52,60 44,58 38,54 C34,58 30,64 28,70 C24,66 18,66 14,66 Z" fill="url(#hair)" stroke="#5E0808" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M26,40 C32,30 42,26 52,26" fill="none" stroke="#FFA090" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <!-- the visible eye -->
+  <ellipse cx="45" cy="72" rx="4.5" ry="8" fill="#3A1E0C"/>
+  <ellipse cx="44" cy="69" rx="1.8" ry="2.6" fill="#FFFFFF"/>
+</svg>

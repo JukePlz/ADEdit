@@ -1,0 +1,38 @@
+# Builds the Linux (GTK) and Windows (WinForms) plugin DLLs on every push to master (merged pull requests
+# included). Both builds run on Linux: the Windows project uses EnableWindowsTargeting.
+# The DLLs are uploaded as workflow artifacts: ADEdit-linux and ADEdit-windows.
+name: Build
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+
+      - name: Build Linux plugin (GTK)
+        run: dotnet build src/ADEdit.Plugin.Gtk -c Release
+
+      - name: Build Windows plugin (WinForms)
+        run: dotnet build src/ADEdit.Plugin.Windows -c Release
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ADEdit-linux
+          path: src/ADEdit.Plugin.Gtk/bin/Release/net8.0/ADEdit.dll
+          if-no-files-found: error
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ADEdit-windows
+          path: src/ADEdit.Plugin.Windows/bin/Release/net8.0-windows/ADEdit.dll
+          if-no-files-found: error

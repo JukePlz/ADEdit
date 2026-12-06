@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Linux build (GTK4 / Gir.Core). Core sources are compiled in so the plugin is a single DLL. -->
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>ADEdit</AssemblyName>
+    <RootNamespace>ADEdit.Plugin</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="GirCore.Adw-1" Version="0.5.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\ADEdit.Core\*.cs" LinkBase="Core" />
+    <Compile Include="..\Shared\*.cs" LinkBase="Shared" />
+    <!-- Item icons (64 x 64 PNGs rendered from assets/icons/items/*.svg by tools/render-icons.sh). -->
+    <EmbeddedResource Include="..\..\assets\icons\png\*.png" LogicalName="ADEdit.Icons.%(Filename).png" />
+  </ItemGroup>
+
+</Project>

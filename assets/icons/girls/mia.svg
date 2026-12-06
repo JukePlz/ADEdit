@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Portrait icon for Mia: long straight green hair, round swirl glasses, navy dress with a white collar. Simplified head-and-shoulders redraw of her talk portrait. -->
+  <defs><clipPath id="c"><circle cx="50" cy="50" r="46"/></clipPath></defs>
+  <circle cx="50" cy="50" r="47" fill="#D8EED6" stroke="#3E7A44" stroke-width="3"/>
+  <g clip-path="url(#c)" stroke="#5A3426" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M24,86 C20,50 24,18 50,18 C76,18 80,50 76,86 L64,86 L62,62 L38,62 L36,86 Z" fill="#3FAE4A"/>
+    <path d="M12,104 C14,86 30,78 50,78 C70,78 86,86 88,104 Z" fill="#2E4A8A"/>
+    <path d="M40,76 L50,84 L60,76 L56,72 L44,72 Z" fill="#FFFFFF"/>
+    <rect x="44" y="60" width="12" height="14" fill="#F7DCC8"/>
+    <path d="M34,46 C34,32 66,32 66,46 C66,58 58,68 50,68 C42,68 34,58 34,46 Z" fill="#F7DCC8"/>
+    <ellipse cx="43" cy="50" rx="3.6" ry="4.6" fill="#2E4A8A"/><ellipse cx="57" cy="50" rx="3.6" ry="4.6" fill="#2E4A8A"/>
+    <circle cx="44" cy="48.5" r="1.3" fill="#FFF" stroke="none"/><circle cx="58" cy="48.5" r="1.3" fill="#FFF" stroke="none"/>
+    <path d="M47,61 Q50,63 53,61" fill="none" stroke-width="1.4"/>
+    <circle cx="42" cy="50" r="7" fill="#FFFFFF"/><circle cx="58" cy="50" r="7" fill="#FFFFFF"/>
+    <path d="M42,50 m-1,0 a1,1 0 1 1 2,0 a2.5,2.5 0 1 1 -5,0 a4,4 0 1 1 8,0" fill="none" stroke="#333" stroke-width="1.2"/>
+    <path d="M58,50 m-1,0 a1,1 0 1 1 2,0 a2.5,2.5 0 1 1 -5,0 a4,4 0 1 1 8,0" fill="none" stroke="#333" stroke-width="1.2"/>
+    <path d="M49,50 L51,50" stroke="#333" stroke-width="1.6"/>
+    <path d="M33,46 C30,28 40,22 52,22 C64,22 70,30 67,46 C62,36 54,30 46,32 C40,34 36,40 33,46 Z" fill="#3FAE4A"/>
+  </g>
+</svg>

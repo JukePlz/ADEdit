@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Cursed item flag (0x40): a red skull, front view. -->
+  <defs>
+    <radialGradient id="bone" cx="0.4" cy="0.3" r="0.8"><stop offset="0" stop-color="#FF6A5A"/><stop offset="0.55" stop-color="#D42A22"/><stop offset="1" stop-color="#8E1010"/></radialGradient>
+  </defs>
+  <!-- cranium and cheekbones -->
+  <path d="M50,6 C26,6 12,22 12,44 C12,56 18,64 26,68 L26,78 C26,82 29,84 33,84 L67,84 C71,84 74,82 74,78 L74,68 C82,64 88,56 88,44 C88,22 74,6 50,6 Z" fill="url(#bone)" stroke="#5E0A0A" stroke-width="3"/>
+  <!-- eye sockets -->
+  <path d="M22,44 C22,35 30,32 38,34 C45,36 46,44 43,51 C40,57 33,58 28,55 C24,53 22,49 22,44 Z" fill="#2A0606"/>
+  <path d="M78,44 C78,35 70,32 62,34 C55,36 54,44 57,51 C60,57 67,58 72,55 C76,53 78,49 78,44 Z" fill="#2A0606"/>
+  <!-- nose -->
+  <path d="M50,56 L44,67 L56,67 Z" fill="#2A0606"/>
+  <!-- teeth -->
+  <path d="M34,74 L34,84 M42,74 L42,84 M50,74 L50,84 M58,74 L58,84 M66,74 L66,84" stroke="#5E0A0A" stroke-width="2.5"/>
+  <path d="M30,74 L70,74" stroke="#5E0A0A" stroke-width="2.5"/>
+  <!-- highlight -->
+  <path d="M30,18 C36,13 44,11 50,11" fill="none" stroke="#FFB0A8" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+</svg>

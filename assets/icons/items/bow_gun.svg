@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Bow Gun (Sword 15, a troll weapon with its own sprite): simplified from the game's art. A crossbow seen from
+       above: a tan bow arching to the top right with dark red tips and a straight dark red string, a tan stock with
+       dark red fittings running to the bottom left and a pink-red butt. -->
+  <defs>
+    <linearGradient id="tan" gradientUnits="userSpaceOnUse" x1="40" y1="20" x2="60" y2="40"><stop offset="0" stop-color="#F0DEA0"/><stop offset="0.5" stop-color="#D2BC7C"/><stop offset="1" stop-color="#9C8448"/></linearGradient>
+    <linearGradient id="butt" gradientUnits="userSpaceOnUse" x1="10" y1="80" x2="24" y2="94"><stop offset="0" stop-color="#F0B49C"/><stop offset="0.5" stop-color="#C86464"/><stop offset="1" stop-color="#7A2626"/></linearGradient>
+  </defs>
+  <!-- stock and butt -->
+  <path d="M68,30 L76,38 L28,86 L20,78 Z" fill="url(#tan)"/>
+  <path d="M60,44 L66,50 M48,56 L54,62" stroke="#6E1C1C" stroke-width="4"/>
+  <path d="M20,74 L32,86 L18,100 L4,88 Z" fill="url(#butt)"/>
+  <circle cx="34" cy="76" r="3" fill="#FFF0C0"/>
+  <!-- string -->
+  <path d="M14,20 L84,90" stroke="#7A2020" stroke-width="2.5"/>
+  <!-- bow -->
+  <path d="M10,22 C22,8 54,4 72,24 C92,44 92,72 86,92 L78,90 C84,72 82,48 66,32 C50,16 26,18 14,28 Z" fill="url(#tan)"/>
+  <path d="M10,22 C22,8 54,4 72,24 C92,44 92,72 86,92" fill="none" stroke="#FFF4C8" stroke-width="1.5" opacity="0.7"/>
+  <path d="M8,20 L14,16 L18,26 L12,30 Z M80,88 L88,86 L90,96 L82,98 Z" fill="#7A2020"/>
+</svg>

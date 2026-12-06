@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Hammer (Sword 14, a troll weapon with its own sprite): simplified from the game's art. A morning star: a dark
+       olive ball with eight silver spikes on a gold handle running to the bottom left. -->
+  <defs>
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="20" y1="70" x2="28" y2="78"><stop offset="0" stop-color="#E8D48C"/><stop offset="0.55" stop-color="#B49650"/><stop offset="1" stop-color="#6E5A24"/></linearGradient>
+    <radialGradient id="ball" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#7A7448"/><stop offset="0.6" stop-color="#3E3A22"/><stop offset="1" stop-color="#1C1A10"/></radialGradient>
+    <linearGradient id="spike" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFF4"/><stop offset="0.5" stop-color="#D6D6CC"/><stop offset="1" stop-color="#84848C"/></linearGradient>
+  </defs>
+  <!-- handle -->
+  <path d="M42,58 L49,65 L21,93 L14,86 Z" fill="url(#gold)"/>
+  <path d="M36,66 L42,72 M29,73 L35,79 M22,80 L28,86" stroke="#5A4A18" stroke-width="2"/>
+  <path d="M12,86 L21,95" stroke="#8C7434" stroke-width="6" stroke-linecap="round"/>
+  <!-- spikes, one shape turned in steps of 45 degrees around the ball's centre -->
+  <g transform="translate(60,40)">
+    <g id="s"><path d="M-8,-18 L-2.5,-35 L2.5,-35 L8,-18 Z" fill="url(#spike)"/></g>
+    <use href="#s" transform="rotate(45)"/>
+    <use href="#s" transform="rotate(90)"/>
+    <use href="#s" transform="rotate(135)"/>
+    <use href="#s" transform="rotate(180)"/>
+    <use href="#s" transform="rotate(225)"/>
+    <use href="#s" transform="rotate(270)"/>
+    <use href="#s" transform="rotate(315)"/>
+    <circle r="22" fill="url(#ball)"/>
+    <!-- the spike facing the viewer -->
+    <path d="M0,-8 L8,0 L0,8 L-8,0 Z" fill="url(#spike)"/>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Roses (Gift 2): simplified from the game's sprite: a bouquet wrapped in a cream paper cone pointing to the bottom
+       left; a tight cluster of red roses with green leaves sits in the cone's open end, the front of the paper folded
+       over the stems and tied with a brown band. -->
+  <defs>
+    <linearGradient id="back" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#C8B07A"/><stop offset="1" stop-color="#9A8250"/></linearGradient>
+    <linearGradient id="front" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#F0E4C4"/><stop offset="1" stop-color="#D8C49A"/></linearGradient>
+    <radialGradient id="rose" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#FF7A8A"/><stop offset="0.55" stop-color="#D02038"/><stop offset="1" stop-color="#7A0A18"/></radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ACC4E"/><stop offset="1" stop-color="#1E7A28"/></linearGradient>
+  </defs>
+  <!-- back of the paper cone, behind the flowers -->
+  <path d="M10,92 L20,36 C34,14 70,8 90,32 Z" fill="url(#back)" stroke="#5E4A22" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- leaves around the cluster -->
+  <path d="M30,44 C26,30 32,20 42,18 C42,28 38,38 30,44 Z" fill="url(#leaf)" stroke="#0E4A16" stroke-width="2"/>
+  <path d="M74,22 C84,16 94,20 96,28 C88,32 80,30 74,22 Z" fill="url(#leaf)" stroke="#0E4A16" stroke-width="2"/>
+  <path d="M80,56 C90,58 96,66 94,74 C86,72 80,66 80,56 Z" fill="url(#leaf)" stroke="#0E4A16" stroke-width="2"/>
+  <!-- roses: one cluster of four overlapping blooms -->
+  <g stroke="#5A0610" stroke-width="2">
+    <circle cx="48" cy="30" r="13" fill="url(#rose)"/>
+    <circle cx="70" cy="36" r="13" fill="url(#rose)"/>
+    <circle cx="44" cy="52" r="12" fill="url(#rose)"/>
+    <circle cx="66" cy="58" r="13" fill="url(#rose)"/>
+  </g>
+  <g fill="none" stroke="#5A0610" stroke-width="1.8" stroke-linecap="round">
+    <path d="M42,30 C43,24 52,23 54,29 C55,34 49,36 46,33"/>
+    <path d="M64,36 C65,30 74,29 76,35 C77,40 71,42 68,39"/>
+    <path d="M39,52 C40,47 48,46 49,51 C50,56 45,57 42,55"/>
+    <path d="M60,58 C61,52 70,51 72,57 C73,62 67,64 64,61"/>
+  </g>
+  <!-- front of the paper, folded over the stems -->
+  <path d="M10,92 L30,52 C42,64 58,72 80,74 Z" fill="url(#front)" stroke="#5E4A22" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M30,52 C38,66 52,74 80,74" fill="none" stroke="#C8B07A" stroke-width="2"/>
+  <!-- tie -->
+  <path d="M13,77 L28,87" stroke="#6E4418" stroke-width="6" stroke-linecap="round"/>
+  <path d="M13,77 L28,87" stroke="#A8743A" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
